@@ -1,0 +1,1 @@
+/usr/bin/c++ -rdynamic "CMakeFiles/runAllTests.dir/class/classes/ialca006/lab-5-github-actions-ialca006-jrami523-3/src/rectangle.cpp.o" CMakeFiles/runAllTests.dir/test.cpp.o -o runAllTests  lib/libgtest.a lib/libgtest_main.a lib/libgtest.a -lpthread 
